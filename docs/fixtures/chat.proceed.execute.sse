@@ -1,0 +1,93 @@
+event: started
+data: {"event": "started", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:44:05.952999+00:00", "data": {}}
+
+event: progress
+data: {"event": "progress", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:44:06.073999+00:00", "data": {"stage": "execute_plan_node", "message": "Creating the sounds"}}
+
+: keepalive
+
+: keepalive
+
+: keepalive
+
+event: narration
+data: {"event": "narration", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:44:55.383000+00:00", "data": {"text": "Rendering the sounds, 1 of 4 batches done"}}
+
+event: sound
+data: {"event": "sound", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:44:59.075000+00:00", "data": {"file": {"file_id": "fil_845ad7c96a9e4348b3e3f861", "kind": "audio", "role": "ambience", "format": "wav", "duration": 30.0, "size_bytes": null, "plumes": 0, "expires_at": "2026-12-07T17:44:59.075000Z"}, "role": "ambience", "prompt": "Quiet indoor room tone, still air with a faint environmental hush, consistent and unobtrusive throughout the full video, mid-distance perspective.", "start_seconds": 0.0, "visible": 30.0, "chunk_id": "chunk_0000_64c16381ca-sdk-e2e-003_fb47283ee84a438b8f44a830c9d7298e"}}
+
+event: narration
+data: {"event": "narration", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:44:59.076000+00:00", "data": {"text": "Quiet indoor room tone, still air with a faint environmental hush, consistent and unobtrusive throughout the full video, mid-distance perspective"}}
+
+event: narration
+data: {"event": "narration", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:00.743000+00:00", "data": {"text": "Rendering the sounds, 2 of 4 batches done"}}
+
+event: sound
+data: {"event": "sound", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:01.227000+00:00", "data": {"file": {"file_id": "fil_35bc375185e849ec96d47743", "kind": "audio", "role": "hard_sfx", "format": "wav", "duration": 1.404, "size_bytes": null, "plumes": 0, "expires_at": "2026-12-07T17:45:01.237000Z"}, "role": "hard_sfx", "prompt": "Wooden drawer sliding closed, steady wood-on-wood friction ending in a muted contact, near perspective.", "start_seconds": 10.936, "visible": 1.404, "chunk_id": "chunk_0002_64c16381ca-sdk-e2e-003_45617b4f084d457a9a6bb9689db7243b"}}
+
+event: narration
+data: {"event": "narration", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:01.228000+00:00", "data": {"text": "Wooden drawer sliding closed, steady wood-on-wood friction ending in a muted contact"}}
+
+event: narration
+data: {"event": "narration", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:04.377999+00:00", "data": {"text": "Rendering the sounds, 3 of 4 batches done"}}
+
+event: sound
+data: {"event": "sound", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:05.108000+00:00", "data": {"file": {"file_id": "fil_726af91983994252921e1684", "kind": "audio", "role": "foley", "format": "wav", "duration": 1.604, "size_bytes": null, "plumes": 0, "expires_at": "2026-12-07T17:45:05.118000Z"}, "role": "foley", "prompt": "Bare foot pressing onto hardwood, muted skin-on-wood landing and weight transfer, near perspective.", "start_seconds": 5.833, "visible": 1.604, "chunk_id": "chunk_0001_64c16381ca-sdk-e2e-003_70fd3550e9a4447192fcc73f1957f0d1"}}
+
+event: narration
+data: {"event": "narration", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:05.108999+00:00", "data": {"text": "Bare foot pressing onto hardwood, muted skin-on-wood landing and weight transfer"}}
+
+event: narration
+data: {"event": "narration", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:07.627000+00:00", "data": {"text": "Rendering the sounds, 4 of 4 batches done"}}
+
+event: sound
+data: {"event": "sound", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:09.039000+00:00", "data": {"file": {"file_id": "fil_8ec16297c14c46a4b5e94c4c", "kind": "audio", "role": "foley", "format": "wav", "duration": 2.877, "size_bytes": null, "plumes": 0, "expires_at": "2026-12-07T17:45:09.052000Z"}, "role": "foley", "prompt": "Metal pen tip scratching notebook paper, fine dry writing strokes, close perspective.", "start_seconds": 18.92, "visible": 2.877, "chunk_id": "chunk_0004_64c16381ca-sdk-e2e-003_f986713a9c08490aafd83e3768c764b7"}}
+
+event: narration
+data: {"event": "narration", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:09.040000+00:00", "data": {"text": "Metal pen tip scratching notebook paper, fine dry writing strokes"}}
+
+event: progress
+data: {"event": "progress", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:09.451000+00:00", "data": {"stage": "assembly", "message": "Fitting the sounds to your video"}}
+
+event: progress
+data: {"event": "progress", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:09.571000+00:00", "data": {"stage": "assembly", "message": "Fitting the sounds to your video"}}
+
+event: progress
+data: {"event": "progress", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:09.678000+00:00", "data": {"stage": "assembly", "message": "Fitting the sounds to your video"}}
+
+event: progress
+data: {"event": "progress", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:09.793999+00:00", "data": {"stage": "assembly", "message": "Fitting the sounds to your video"}}
+
+event: message
+data: {"event": "message", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:09.902000+00:00", "data": {"text": "Synthesized 4 audio "}}
+
+event: message
+data: {"event": "message", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:09.927000+00:00", "data": {"text": "asset(s) across 4 "}}
+
+event: message
+data: {"event": "message", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:09.952000+00:00", "data": {"text": "chunk(s) and assembled "}}
+
+event: message
+data: {"event": "message", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:09.976999+00:00", "data": {"text": "them into your "}}
+
+event: message
+data: {"event": "message", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:10.001999+00:00", "data": {"text": "timeline."}}
+
+event: file
+data: {"event": "file", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:10.288000+00:00", "data": {"file_id": "fil_845ad7c96a9e4348b3e3f861", "kind": "audio", "role": "ambience", "format": "wav", "duration": 30.0, "size_bytes": null, "plumes": 0, "expires_at": "2026-12-07T17:44:59.075000Z"}}
+
+event: file
+data: {"event": "file", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:10.288999+00:00", "data": {"file_id": "fil_35bc375185e849ec96d47743", "kind": "audio", "role": "hard_sfx", "format": "wav", "duration": 1.404, "size_bytes": null, "plumes": 0, "expires_at": "2026-12-07T17:45:01.237000Z"}}
+
+event: file
+data: {"event": "file", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:10.289999+00:00", "data": {"file_id": "fil_726af91983994252921e1684", "kind": "audio", "role": "foley", "format": "wav", "duration": 1.604, "size_bytes": null, "plumes": 0, "expires_at": "2026-12-07T17:45:05.118000Z"}}
+
+event: file
+data: {"event": "file", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:10.291000+00:00", "data": {"file_id": "fil_8ec16297c14c46a4b5e94c4c", "kind": "audio", "role": "foley", "format": "wav", "duration": 2.877, "size_bytes": null, "plumes": 0, "expires_at": "2026-12-07T17:45:09.052000Z"}}
+
+event: usage
+data: {"event": "usage", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:10.292000+00:00", "data": {"plumes": 0}}
+
+event: done
+data: {"event": "done", "service": "catalyst", "session_id": "sdk-e2e-003", "request_id": "req_47e9bc3569a64f4ab7e9", "timestamp": "2026-11-07T17:45:10.292999+00:00", "data": {"summary": {"reply": "Synthesized 4 audio asset(s) across 4 chunk(s) and assembled them into your timeline.", "status": "completed"}, "files": [{"file_id": "fil_845ad7c96a9e4348b3e3f861", "kind": "audio", "role": "ambience", "format": "wav", "duration": 30.0, "size_bytes": null, "plumes": 0, "expires_at": "2026-12-07T17:44:59.075000Z"}, {"file_id": "fil_35bc375185e849ec96d47743", "kind": "audio", "role": "hard_sfx", "format": "wav", "duration": 1.404, "size_bytes": null, "plumes": 0, "expires_at": "2026-12-07T17:45:01.237000Z"}, {"file_id": "fil_726af91983994252921e1684", "kind": "audio", "role": "foley", "format": "wav", "duration": 1.604, "size_bytes": null, "plumes": 0, "expires_at": "2026-12-07T17:45:05.118000Z"}, {"file_id": "fil_8ec16297c14c46a4b5e94c4c", "kind": "audio", "role": "foley", "format": "wav", "duration": 2.877, "size_bytes": null, "plumes": 0, "expires_at": "2026-12-07T17:45:09.052000Z"}], "usage": {"plumes": 0}}}
+

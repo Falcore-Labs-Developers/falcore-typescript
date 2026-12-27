@@ -1,0 +1,20 @@
+id: 1
+event: started
+data: {"event": "started", "service": "catalyst", "session_id": "my-session", "request_id": "req_0123456789abcdef0123", "timestamp": "2026-11-08T12:00:00+00:00", "data": {}}
+
+id: 2
+event: progress
+data: {"event": "progress", "service": "catalyst", "session_id": "my-session", "request_id": "req_0123456789abcdef0123", "timestamp": "2026-11-08T12:00:00+00:00", "data": {"stage": "execute_plan_node", "message": "Creating the sounds"}}
+
+id: 3
+event: file
+data: {"event": "file", "service": "catalyst", "session_id": "my-session", "request_id": "req_0123456789abcdef0123", "timestamp": "2026-11-08T12:00:00+00:00", "data": {"file_id": "fil_005033c8d6174369a80df306", "kind": "audio", "role": "sound", "format": "wav", "duration": 2.0, "size_bytes": 176444, "plumes": 0, "expires_at": "2026-12-08T12:00:00Z"}}
+
+id: 4
+event: usage
+data: {"event": "usage", "service": "catalyst", "session_id": "my-session", "request_id": "req_0123456789abcdef0123", "timestamp": "2026-11-08T12:00:00+00:00", "data": {"plumes": 0}}
+
+id: 5
+event: done
+data: {"event": "done", "service": "catalyst", "session_id": "my-session", "request_id": "req_0123456789abcdef0123", "timestamp": "2026-11-08T12:00:00+00:00", "data": {"summary": {"count": 1, "requested": 1, "failed": 0}, "files": [{"file_id": "fil_005033c8d6174369a80df306", "kind": "audio", "role": "sound", "format": "wav", "duration": 2.0, "size_bytes": 176444, "plumes": 0, "expires_at": "2026-12-08T12:00:00Z"}], "usage": {"plumes": 0}}}
+

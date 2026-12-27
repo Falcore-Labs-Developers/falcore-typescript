@@ -1,0 +1,22 @@
+{
+  "success": false,
+  "request_id": "req_0123456789abcdef0123",
+  "service": "gateway",
+  "session_id": null,
+  "status": "failed",
+  "data": null,
+  "files": [],
+  "usage": {
+    "plumes": 0
+  },
+  "error": {
+    "code": "CONCURRENCY_LIMIT",
+    "message": "This key allows 4 requests at the same time. Wait for one to finish.",
+    "retryable": true,
+    "details": {
+      "scope": "concurrent_requests",
+      "limit": 4,
+      "retry_after_seconds": 1
+    }
+  }
+}

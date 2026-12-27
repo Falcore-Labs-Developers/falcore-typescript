@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "request_id": "req_0123456789abcdef0123",
+  "service": "catalyst",
+  "session_id": null,
+  "status": "completed",
+  "data": {
+    "status": "healthy",
+    "dependencies": {
+      "postgres": true,
+      "redis": true
+    }
+  },
+  "files": [],
+  "usage": {
+    "plumes": 0
+  },
+  "error": null
+}

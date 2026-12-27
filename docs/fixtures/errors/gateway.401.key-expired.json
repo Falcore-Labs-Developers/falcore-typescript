@@ -1,0 +1,17 @@
+{
+  "success": false,
+  "request_id": "req_0123456789abcdef0123",
+  "service": "gateway",
+  "session_id": null,
+  "status": "failed",
+  "data": null,
+  "files": [],
+  "usage": {
+    "plumes": 0
+  },
+  "error": {
+    "code": "KEY_EXPIRED",
+    "message": "This API key has expired. Ask your administrator for a new key or a new expiry date.",
+    "retryable": false
+  }
+}

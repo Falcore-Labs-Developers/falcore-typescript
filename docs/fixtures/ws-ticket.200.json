@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "request_id": "req_0123456789abcdef0123",
+  "service": "catalyst",
+  "session_id": null,
+  "status": "completed",
+  "data": {
+    "ticket": "<opaque>",
+    "expires_in": 60
+  },
+  "files": [],
+  "usage": {
+    "plumes": 0
+  },
+  "error": null
+}

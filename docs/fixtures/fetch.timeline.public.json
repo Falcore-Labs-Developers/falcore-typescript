@@ -1,0 +1,58 @@
+{
+  "success": true,
+  "request_id": "req_0123456789abcdef0123",
+  "service": "catalyst",
+  "session_id": "my-session",
+  "status": "completed",
+  "data": {
+    "timeline": {
+      "chunks": [
+        {
+          "id": "chk_3ab7ab619c57e4979934",
+          "index": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 4.68,
+          "context": "A tight close-up of a person's eyes."
+        },
+        {
+          "id": "chk_2bef98623505a522d4c3",
+          "index": 1,
+          "start_seconds": 4.68,
+          "end_seconds": 8.44,
+          "context": "A bare foot steps onto hardwood."
+        }
+      ],
+      "tracks": [
+        {
+          "id": "trk_c4e597ff01dd75fbbe77",
+          "kind": "ambience",
+          "layer": 1,
+          "chunk_id": "chk_3ab7ab619c57e4979934",
+          "file_id": "fil_005033c8d6174369a80df306",
+          "start_seconds": 0.0,
+          "end_seconds": 30.0,
+          "trim_start_seconds": 0.0,
+          "trim_end_seconds": 0.0,
+          "prompt": "Quiet room tone."
+        },
+        {
+          "id": "trk_2c2fcb96d5bafd72e7cb",
+          "kind": "foley",
+          "layer": 1,
+          "chunk_id": "chk_2bef98623505a522d4c3",
+          "file_id": "fil_8ec16297c14c46a4b5e94c4c",
+          "start_seconds": 5.833,
+          "end_seconds": 7.437,
+          "trim_start_seconds": 0.0,
+          "trim_end_seconds": 0.0,
+          "prompt": "Bare foot on hardwood."
+        }
+      ]
+    }
+  },
+  "files": [],
+  "usage": {
+    "plumes": 0
+  },
+  "error": null
+}

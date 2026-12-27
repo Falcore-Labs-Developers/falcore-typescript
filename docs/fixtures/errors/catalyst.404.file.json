@@ -1,0 +1,1 @@
+{"success":false,"request_id":"req_...","service":"catalyst","session_id":null,"status":"failed","data":null,"files":[],"usage":{"plumes":0},"error":{"code":"NOT_FOUND","message":"File not found.","retryable":false}}

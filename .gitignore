@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+*.tgz
+.live-key
+.env
+.env.*
+.DS_Store
+*.part

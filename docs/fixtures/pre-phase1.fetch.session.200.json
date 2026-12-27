@@ -1,0 +1,218 @@
+{
+  "success": true,
+  "request_id": "req_6cbe879736b344879aa6",
+  "service": "catalyst",
+  "session_id": "sdk-e2e-003",
+  "status": "completed",
+  "data": {
+    "messages": [
+      {
+        "service": "catalyst",
+        "role": "user",
+        "content": "Add sound design to this video: ambience and key sound effects only, no music.",
+        "timestamp": "2026-11-07T17:32:57.380000Z"
+      },
+      {
+        "service": "catalyst",
+        "role": "assistant",
+        "content": "The plan is ready: 6 scenes, 38 layers. Open it to review or edit, then proceed.",
+        "timestamp": "2026-11-07T17:33:58.196000Z"
+      },
+      {
+        "service": "catalyst",
+        "role": "user",
+        "content": "Edit the plan: keep only 4 layers in total across the whole video (one ambience bed plus the three most important sound effects) and remove everything else. Show me the updated plan.",
+        "timestamp": "2026-11-07T17:43:33.199000Z"
+      },
+      {
+        "service": "catalyst",
+        "role": "assistant",
+        "content": "Updated the plan (v2). Review it, then proceed.",
+        "timestamp": "2026-11-07T17:43:58.183000Z"
+      },
+      {
+        "service": "catalyst",
+        "role": "user",
+        "content": "PROCEED",
+        "timestamp": "2026-11-07T17:44:05.950000Z"
+      },
+      {
+        "service": "catalyst",
+        "role": "assistant",
+        "content": "Synthesized 4 audio asset(s) across 4 chunk(s) and assembled them into your timeline.",
+        "timestamp": "2026-11-07T17:45:10.448000Z"
+      }
+    ],
+    "videos": [
+      {
+        "video_id": "vid_e1608b5080dd4be6b8fcbf24",
+        "status": "ready",
+        "original_name": "video_0-25s.mp4",
+        "size_bytes": 3619071,
+        "duration_seconds": null,
+        "path": "<internal-storage-path>",
+        "expires_at": "2026-12-07T17:31:59.226000Z"
+      }
+    ],
+    "timeline": {
+      "chunks": [
+        {
+          "id": "6d13504f-40b3-47e5-9bec-42ffe2736a0f",
+          "chunkId": "chunk_0000_64c16381ca-sdk-e2e-003_fb47283ee84a438b8f44a830c9d7298e",
+          "timestampStart": 0.0,
+          "timestampEnd": 4.68,
+          "visualContext": "A tight close-up of a person's eyes with strong directional lighting across the face, transitioning to a shot of the person lying on a blue pillow."
+        },
+        {
+          "id": "2ebd366d-1ff3-4ebe-bfb6-a6373ef2e490",
+          "chunkId": "chunk_0002_64c16381ca-sdk-e2e-003_45617b4f084d457a9a6bb9689db7243b",
+          "timestampStart": 8.44,
+          "timestampEnd": 12.6,
+          "visualContext": "A person opens a wooden dresser drawer, retrieves a black notebook, and closes the drawer, ending with a close-up of a pen on a shelf."
+        },
+        {
+          "id": "0b451693-1eb8-4b30-8962-832f2449fa3f",
+          "chunkId": "chunk_0001_64c16381ca-sdk-e2e-003_70fd3550e9a4447192fcc73f1957f0d1",
+          "timestampStart": 4.68,
+          "timestampEnd": 8.44,
+          "visualContext": "A close-up of a person's face lying on a pillow, followed by a cut to a bare foot stepping onto a hardwood floor and then moving away, ending with a shot of a wooden dresser."
+        },
+        {
+          "id": "05cce0db-4714-4de0-a9a6-4739dfd6d009",
+          "chunkId": "chunk_0003_64c16381ca-sdk-e2e-003_50a5fc3331f74d7da7fd5ae8ca2f23b8",
+          "timestampStart": 12.6,
+          "timestampEnd": 18.92,
+          "visualContext": "A person picks up a pen from a shelf, opens a notebook on a desk, and begins to write."
+        },
+        {
+          "id": "df3f0656-f704-456f-8c68-8495131ebd1c",
+          "chunkId": "chunk_0005_64c16381ca-sdk-e2e-003_bed6746cea8640e68e50dc74da759ca3",
+          "timestampStart": 22.32,
+          "timestampEnd": 25.0,
+          "visualContext": "A close-up overhead shot of a person writing in a small notebook on a wooden surface."
+        },
+        {
+          "id": "14d23324-1686-47ce-adb8-5e37d94defba",
+          "chunkId": "chunk_0004_64c16381ca-sdk-e2e-003_f986713a9c08490aafd83e3768c764b7",
+          "timestampStart": 18.92,
+          "timestampEnd": 22.32,
+          "visualContext": "A person is writing in a notebook with a pen, followed by a cut to a top-down view of the process."
+        }
+      ],
+      "tracks": [
+        {
+          "track_id": "a5539cd2-2507-49b7-a49d-da8c7c4baefe",
+          "layer_number": 1,
+          "track_type": "master",
+          "stitch_id": "dcb58689-bd9d-4f33-817a-124798460e25",
+          "sound_id": "ad818da2-3ec8-48e8-a1e6-fc644c2b6990",
+          "layer_track_id": "ambience_track_1",
+          "chunk_id": "chunk_0000_64c16381ca-sdk-e2e-003_fb47283ee84a438b8f44a830c9d7298e",
+          "timestamp_start": 0.0,
+          "timestamp_end": 30.0,
+          "trim_start": 0.0,
+          "trim_end": 0.0,
+          "prompt": "Quiet indoor room tone, still air with a faint environmental hush, consistent and unobtrusive throughout the full video, mid-distance perspective."
+        },
+        {
+          "track_id": "a5dbb68a-f173-470a-b88e-65eb5dd1036b",
+          "layer_number": 1,
+          "track_type": "master",
+          "stitch_id": "d76c4fd4-0111-46d7-b4c3-d8833a589154",
+          "sound_id": "332af4a3-d1ae-4467-8d71-da1205ff18ba",
+          "layer_track_id": "sfx_track_2",
+          "chunk_id": "chunk_0002_64c16381ca-sdk-e2e-003_45617b4f084d457a9a6bb9689db7243b",
+          "timestamp_start": 2.496,
+          "timestamp_end": 3.9,
+          "trim_start": 0.0,
+          "trim_end": 0.0,
+          "prompt": "Wooden drawer sliding closed, steady wood-on-wood friction ending in a muted contact, near perspective."
+        },
+        {
+          "track_id": "d4a667df-cc6f-4bda-b53b-c9d5a965d7f5",
+          "layer_number": 1,
+          "track_type": "master",
+          "stitch_id": "ab221359-4ada-48a7-99af-9f3298f3e1da",
+          "sound_id": "3f375c3e-74d7-48f7-89b4-eb9be2c1c8ce",
+          "layer_track_id": "foley_track_3",
+          "chunk_id": "chunk_0001_64c16381ca-sdk-e2e-003_70fd3550e9a4447192fcc73f1957f0d1",
+          "timestamp_start": 1.153,
+          "timestamp_end": 2.757,
+          "trim_start": 0.0,
+          "trim_end": 0.0,
+          "prompt": "Bare foot pressing onto hardwood, muted skin-on-wood landing and weight transfer, near perspective."
+        },
+        {
+          "track_id": "7875eb02-8478-49c4-a395-647d955af746",
+          "layer_number": 1,
+          "track_type": "master",
+          "stitch_id": "e3ba4811-8ad3-4711-afa3-fe82c2da3474",
+          "sound_id": "4e96b841-e2db-4f89-8250-044a4f2e6068",
+          "layer_track_id": "foley_track_1",
+          "chunk_id": "chunk_0004_64c16381ca-sdk-e2e-003_f986713a9c08490aafd83e3768c764b7",
+          "timestamp_start": 0.0,
+          "timestamp_end": 2.877,
+          "trim_start": 0.0,
+          "trim_end": 0.0,
+          "prompt": "Metal pen tip scratching notebook paper, fine dry writing strokes, close perspective."
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "file_id": "fil_6bd6eaa57aef444da230298a",
+      "kind": "video",
+      "role": "source",
+      "format": "mp4",
+      "duration": null,
+      "size_bytes": 3619071,
+      "plumes": 0,
+      "expires_at": "2026-12-07T17:31:59.266000Z"
+    },
+    {
+      "file_id": "fil_845ad7c96a9e4348b3e3f861",
+      "kind": "audio",
+      "role": "ambience",
+      "format": "wav",
+      "duration": 30.0,
+      "size_bytes": null,
+      "plumes": 0,
+      "expires_at": "2026-12-07T17:44:59.075000Z"
+    },
+    {
+      "file_id": "fil_35bc375185e849ec96d47743",
+      "kind": "audio",
+      "role": "hard_sfx",
+      "format": "wav",
+      "duration": 1.404,
+      "size_bytes": null,
+      "plumes": 0,
+      "expires_at": "2026-12-07T17:45:01.237000Z"
+    },
+    {
+      "file_id": "fil_726af91983994252921e1684",
+      "kind": "audio",
+      "role": "foley",
+      "format": "wav",
+      "duration": 1.604,
+      "size_bytes": null,
+      "plumes": 0,
+      "expires_at": "2026-12-07T17:45:05.118000Z"
+    },
+    {
+      "file_id": "fil_8ec16297c14c46a4b5e94c4c",
+      "kind": "audio",
+      "role": "foley",
+      "format": "wav",
+      "duration": 2.877,
+      "size_bytes": null,
+      "plumes": 0,
+      "expires_at": "2026-12-07T17:45:09.052000Z"
+    }
+  ],
+  "usage": {
+    "plumes": 0
+  },
+  "error": null
+}

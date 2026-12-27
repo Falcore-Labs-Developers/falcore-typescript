@@ -1,0 +1,22 @@
+{
+  "success": false,
+  "request_id": "req_0123456789abcdef0123",
+  "service": "gateway",
+  "session_id": null,
+  "status": "failed",
+  "data": null,
+  "files": [],
+  "usage": {
+    "plumes": 0
+  },
+  "error": {
+    "code": "QUOTA_EXCEEDED",
+    "message": "This API user has run out of PLUMES.",
+    "retryable": false,
+    "details": {
+      "balance": 0,
+      "required": 1,
+      "unit": "PLUMES"
+    }
+  }
+}

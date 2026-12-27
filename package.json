@@ -1,0 +1,77 @@
+{
+  "name": "falcore",
+  "version": "0.2.0",
+  "description": "Official TypeScript client and CLI for the Falcore API: sound effects, music and sound design for video.",
+  "private": false,
+  "license": "MIT",
+  "author": "Falcore Labs",
+  "homepage": "https://falcorelabs.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Falcore-Labs-Developers/falcore-typescript.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Falcore-Labs-Developers/falcore-typescript/issues"
+  },
+  "keywords": [
+    "falcore",
+    "audio",
+    "sound-design",
+    "music",
+    "mcp",
+    "sdk",
+    "cli"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "falcore": "./dist/cli.js"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node -e \"import('node:fs').then(fs => fs.rmSync('dist', { recursive: true, force: true }))\" && tsup",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests",
+    "test": "vitest run --coverage",
+    "test:live": "FALCORE_LIVE=1 vitest run tests/live",
+    "check": "npm run typecheck && npm run lint && npm test && npm run build",
+    "prepublishOnly": "npm run check"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@types/node": "^20.14.0",
+    "@vitest/coverage-v8": "^2.1.0",
+    "eslint": "^9.0.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0",
+    "typescript-eslint": "^8.0.0",
+    "vitest": "^2.1.0"
+  }
+}

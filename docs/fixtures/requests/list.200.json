@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "request_id": "req_aaaaaaaaaaaaaaaaaaaa",
+  "service": "catalyst",
+  "session_id": null,
+  "status": "completed",
+  "data": {
+    "requests": [
+      {
+        "id": "req_0123456789abcdef0123",
+        "kind": "wave",
+        "session_id": "my-session",
+        "status": "completed",
+        "async": true,
+        "progress": {},
+        "cancel_requested": false,
+        "created_at": "2026-11-08T12:00:00Z",
+        "started_at": null,
+        "finished_at": "2026-11-08T12:00:00Z",
+        "expires_at": "2026-12-08T12:00:00Z"
+      }
+    ],
+    "next_cursor": null
+  },
+  "files": [],
+  "usage": {
+    "plumes": 0
+  },
+  "error": null
+}

@@ -1,0 +1,12 @@
+export const VERSION = "0.2.0";
+export const API_VERSION = "2026-11-08";
+export const DEFAULT_BASE_URL = "https://api.falcorelabs.com";
+export const CONNECT_TIMEOUT_MS = 5_000;
+export const READ_TIMEOUT_MS = 30_000;
+export const GENERATION_TIMEOUT_MS = 600_000;
+export const DEFAULT_MAX_RETRIES = 2;
+export const INITIAL_RETRY_DELAY_MS = 500;
+export const MAX_RETRY_DELAY_MS = 8_000;
+export const MAX_RETRY_AFTER_MS = 120_000;
+export const SINGLE_UPLOAD_LIMIT = 90 * 1024 * 1024;
+export const LONG_POLL_SECONDS = 25;

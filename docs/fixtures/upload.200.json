@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "request_id": "req_9ec91978ae9f4aefa42a",
+  "service": "catalyst",
+  "session_id": "sdk-e2e-003",
+  "status": "completed",
+  "data": {
+    "video_id": "vid_e1608b5080dd4be6b8fcbf24",
+    "file_id": "fil_6bd6eaa57aef444da230298a",
+    "original_name": "video_0-25s.mp4",
+    "size_bytes": 3619071,
+    "status": "ready",
+    "expires_at": "2026-12-07T17:31:59.226000Z"
+  },
+  "files": [
+    {
+      "file_id": "fil_6bd6eaa57aef444da230298a",
+      "kind": "video",
+      "role": "source",
+      "format": "mp4",
+      "duration": null,
+      "size_bytes": 3619071,
+      "plumes": 0,
+      "expires_at": "2026-12-07T17:31:59.266000Z"
+    }
+  ],
+  "usage": {
+    "plumes": 0
+  },
+  "error": null
+}

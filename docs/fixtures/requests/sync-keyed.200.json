@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "request_id": "req_0123456789abcdef0123",
+  "service": "catalyst",
+  "session_id": "my-session",
+  "status": "completed",
+  "data": {
+    "count": 1,
+    "requested": 1,
+    "failed": 0
+  },
+  "files": [
+    {
+      "file_id": "fil_005033c8d6174369a80df306",
+      "kind": "audio",
+      "role": "sound",
+      "format": "wav",
+      "duration": 2.0,
+      "size_bytes": 176444,
+      "plumes": 0,
+      "expires_at": "2026-12-08T12:00:00Z"
+    }
+  ],
+  "usage": {
+    "plumes": 0
+  },
+  "error": null
+}

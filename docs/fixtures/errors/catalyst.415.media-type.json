@@ -1,0 +1,1 @@
+{"success":false,"request_id":"req_...","service":"catalyst","session_id":null,"status":"failed","data":null,"files":[],"usage":{"plumes":0},"error":{"code":"UNSUPPORTED_MEDIA_TYPE","message":"Only MP4 video (video/mp4, .mp4) is accepted.","retryable":false}}

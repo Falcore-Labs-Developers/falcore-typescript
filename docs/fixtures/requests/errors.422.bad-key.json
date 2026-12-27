@@ -1,0 +1,17 @@
+{
+  "success": false,
+  "request_id": "req_0123456789abcdef0123",
+  "service": "catalyst",
+  "session_id": null,
+  "status": "failed",
+  "data": null,
+  "files": [],
+  "usage": {
+    "plumes": 0
+  },
+  "error": {
+    "code": "INVALID_REQUEST",
+    "message": "Idempotency-Key must be 8 to 128 letters, digits, dot, dash, underscore or colon (a UUID works).",
+    "retryable": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "request_id": "req_0123456789abcdef0123",
+  "service": "catalyst",
+  "session_id": "my-session",
+  "status": "needs_input",
+  "data": {
+    "request": {
+      "id": "req_0123456789abcdef0123",
+      "kind": "chat",
+      "session_id": "my-session",
+      "status": "needs_input",
+      "async": true,
+      "progress": {},
+      "cancel_requested": false,
+      "created_at": "2026-11-08T12:00:00Z",
+      "started_at": "2026-11-08T12:00:00Z",
+      "finished_at": "2026-11-08T12:00:00Z",
+      "expires_at": "2026-12-08T12:00:00Z"
+    },
+    "result": {
+      "reply": "The plan is ready: 6 scenes, 38 layers.",
+      "plan": {
+        "version": 1,
+        "markdown": "# Sound design plan (v1)"
+      }
+    },
+    "poll_after_seconds": null
+  },
+  "files": [],
+  "usage": {
+    "plumes": 0
+  },
+  "error": null
+}

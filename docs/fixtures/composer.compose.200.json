@@ -1,0 +1,72 @@
+{
+  "success": true,
+  "request_id": "req_9a94cc850bde44dc9137",
+  "service": "composer",
+  "session_id": "sdk-e2e-005",
+  "status": "completed",
+  "data": {
+    "genre": "Lo-fi chill (4/4)",
+    "mood": "dreamy",
+    "bpm": 80,
+    "key": "B dorian",
+    "effort": "low",
+    "message": "I've created your Lo-fi chill (4/4) track for you! It's 80 BPM in B dorian, featuring drum kit, Solo Contrabass, Grand Piano, and Vibraphone. Hope you love it \u2014 if you want any changes or edits, just let me know."
+  },
+  "files": [
+    {
+      "file_id": "fil_75d8051c5dc9426399f2c200",
+      "kind": "audio",
+      "role": "master",
+      "format": "mp3",
+      "duration": null,
+      "size_bytes": null,
+      "plumes": 0,
+      "expires_at": "2026-12-07T17:47:11.546000Z"
+    },
+    {
+      "file_id": "fil_8362aad084254d91a7ea5bd9",
+      "kind": "stem",
+      "role": "drum kit",
+      "format": "mid",
+      "duration": null,
+      "size_bytes": null,
+      "plumes": 0,
+      "expires_at": "2026-12-07T17:47:11.574000Z"
+    },
+    {
+      "file_id": "fil_f564978e40d84af3ae62cba9",
+      "kind": "stem",
+      "role": "Solo Contrabass",
+      "format": "mid",
+      "duration": null,
+      "size_bytes": null,
+      "plumes": 0,
+      "expires_at": "2026-12-07T17:47:11.593000Z"
+    },
+    {
+      "file_id": "fil_1d3c67e12ce54e8eaa08cbc2",
+      "kind": "stem",
+      "role": "Grand Piano",
+      "format": "mid",
+      "duration": null,
+      "size_bytes": null,
+      "plumes": 0,
+      "expires_at": "2026-12-07T17:47:11.610000Z"
+    },
+    {
+      "file_id": "fil_43ca8f271c14442a97bf3867",
+      "kind": "stem",
+      "role": "Vibraphone",
+      "format": "mid",
+      "duration": null,
+      "size_bytes": null,
+      "plumes": 0,
+      "expires_at": "2026-12-07T17:47:11.629000Z"
+    }
+  ],
+  "usage": {
+    "plumes": 0,
+    "pricing_version": "2026-10-a"
+  },
+  "error": null
+}

@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "request_id": "req_0123456789abcdef0123",
+  "service": "catalyst",
+  "session_id": "my-session",
+  "status": "completed",
+  "data": {
+    "track_id": "trk_2c2fcb96d5bafd72e7cb",
+    "chunk_id": "chk_2bef98623505a522d4c3",
+    "mode": "improve_prompt",
+    "reply": "Regenerated."
+  },
+  "files": [
+    {
+      "file_id": "fil_8ec16297c14c46a4b5e94c4c",
+      "kind": "audio",
+      "role": "foley",
+      "format": "wav",
+      "duration": 2.877,
+      "size_bytes": null,
+      "plumes": 0,
+      "expires_at": "2026-12-07T17:45:09.052000Z"
+    }
+  ],
+  "usage": {
+    "plumes": 0
+  },
+  "error": null
+}
