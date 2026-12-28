@@ -1,6 +1,6 @@
 {
   "name": "falcore",
-  "version": "0.2.0",
+  "version": "0.0.1",
   "description": "Official TypeScript client and CLI for the Falcore API: sound effects, music and sound design for video.",
   "private": false,
   "license": "MIT",
